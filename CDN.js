@@ -11,7 +11,7 @@
 
   var proxy_url = Lampa.Storage.get('fxapi_proxy', 'https://cors.jacred.stream/');
   if (proxy_url && proxy_url.charAt(proxy_url.length - 1) !== '/') proxy_url += '/';
-  var api_url = 'http://fxapp.biz/api/v2/';
+  var api_url = 'http://filmixapp.vip/api/v2/';
   var ping_auth;
 
   function getToken() {
